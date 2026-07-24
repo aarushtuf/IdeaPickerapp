@@ -1,0 +1,91 @@
+body {
+    background: #0f172a; /* Dark mode background */
+    color: #f8fafc; /* Text color */
+    font-family: 'Roboto', sans-serif; /* Formal font */
+    text-align: center;
+    padding: 40px;
+}
+
+.app-container {
+    max-width: 800px; /* App width */
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+input {
+    padding: 10px;
+    margin: 10px 0;
+    width: calc(100% - 22px);
+    border: none;
+    border-radius: 5px;
+}
+
+button {
+    padding: 12px 20px;
+    background: #3b82f6; /* Primary accent */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #2b6cb0; /* Darker accent on hover */
+}
+
+.wheel-container {
+    margin: 20px auto;
+    position: relative;
+    width: 300px; /* Wheel diameter */
+    height: 300px;
+}
+
+.wheel {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    overflow: hidden; /* Prevent overflowing text */
+    border: 10px solid lightblue; /* Light blue outline */
+    transition: transform 4s cubic-bezier(0.33, 1, 0.68, 1); /* Spin duration */
+}
+
+.segment {
+    position: absolute;
+    width: 50%; /* Half width */
+    height: 50%;
+    background: #3b82f6; /* Default segment color */
+    transform-origin: 100% 100%; /* Center point for rotation */
+    clip-path: polygon(100% 0, 0 100%, 100% 100%); /* Shape of each segment */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    color: white; /* Text color */
+    border-left: 2px solid rgba(255, 255, 255, 0.5); /* Light border for separation */
+    text-align: center; /* Center text within the segment */
+}
+
+#result {
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+.arrow {
+    position: absolute;
+    top: -25px; /* Position above the wheel */
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-bottom: 20px solid #3b82f6; /* Arrow color */
+}
